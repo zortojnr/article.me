@@ -1,0 +1,38 @@
+---
+import type { Article } from "../utils/articles";
+import { categorySlug, formatDate, getArticleUrl, getReadingTime } from "../utils/articles";
+
+interface Props {
+	article: Article;
+	index: number;
+}
+
+const { article, index } = Astro.props;
+const { title, excerpt, category, publishedAt, coverImage, coverImageAlt } = article.data;
+---
+
+<article class:list={["article-card", { "article-card-lead": index === 0 }]} data-article-card data-category={categorySlug(category)}>
+	<a class="article-card-link" href={getArticleUrl(article)}>
+		<div class="article-card-art">
+			{coverImage ? (
+				<img src={coverImage} alt={coverImageAlt ?? ""} loading="lazy" />
+			) : (
+				<div class="article-number-art" aria-hidden="true">
+					<span class="article-number">№ {String(index + 1).padStart(2, "0")}</span>
+					<span class="article-art-rule"></span>
+					<span class="article-art-mark">Z.</span>
+				</div>
+			)}
+			<span class="article-card-arrow" aria-hidden="true">↗</span>
+		</div>
+		<div class="article-card-copy">
+			<div class="article-card-meta">
+				<span>{category}</span>
+				<span>{formatDate(publishedAt)}</span>
+			</div>
+			<h3>{title}</h3>
+			<p>{excerpt}</p>
+			<span class="article-card-read">{getReadingTime(article)} min read</span>
+		</div>
+	</a>
+</article>

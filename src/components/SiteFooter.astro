@@ -1,0 +1,22 @@
+---
+const year = new Date().getFullYear();
+const xSearchUrl = "https://x.com/search?q=ZortoJnr";
+const linkedinSearchUrl =
+	"https://www.linkedin.com/search/results/all/?keywords=ZortoJnr";
+---
+
+<footer class="site-footer">
+	<div class="footer-main">
+		<a class="footer-wordmark" href="/">ZortoJnr</a>
+		<p>A student of what's possible.</p>
+		<div class="footer-links" aria-label="Social links">
+			<a href={xSearchUrl} target="_blank" rel="noreferrer">X <span aria-hidden="true">↗</span></a>
+			<a href={linkedinSearchUrl} target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+		</div>
+	</div>
+	<div class="footer-bottom">
+		<span>© {year} ZortoJnr</span>
+		<a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+		<span>Made for the curious.</span>
+	</div>
+</footer>
