@@ -69,6 +69,18 @@ const categoryCounts = Object.fromEntries(
 							</a>
 						</div>
 						<aside class="featured-note">
+							{featuredArticle.data.coverImage && (
+								<figure class="featured-cover">
+									<img
+										src={featuredArticle.data.coverImage}
+										alt={featuredArticle.data.coverImageAlt ?? ""}
+										loading="lazy"
+									/>
+									{featuredArticle.data.coverImageCaption && (
+										<figcaption>{featuredArticle.data.coverImageCaption}</figcaption>
+									)}
+								</figure>
+							)}
 							<span class="quote-mark" aria-hidden="true">“</span>
 							<blockquote>
 								The systems we created to organise human life also created new

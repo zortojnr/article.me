@@ -33,7 +33,17 @@ export async function getStaticPaths() {
 
 const { article, previous, next, related } = Astro.props;
 const { Content } = await render(article);
-const { title, excerpt, category, publishedAt, seoTitle, seoDescription } = article.data;
+const {
+	title,
+	excerpt,
+	category,
+	publishedAt,
+	seoTitle,
+	seoDescription,
+	coverImage,
+	coverImageAlt,
+	coverImageCaption,
+} = article.data;
 const readingTime = getReadingTime(article);
 ---
 
@@ -61,6 +71,18 @@ const readingTime = getReadingTime(article);
 			</div>
 			<div class="article-header-rule"></div>
 		</header>
+
+		{coverImage && (
+			<figure class="article-cover">
+				<img
+					src={coverImage}
+					alt={coverImageAlt ?? ""}
+					loading="eager"
+					fetchpriority="high"
+				/>
+				{coverImageCaption && <figcaption>{coverImageCaption}</figcaption>}
+			</figure>
+		)}
 
 		<div class="article-body">
 			<Content />

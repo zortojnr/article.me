@@ -7,6 +7,9 @@ publishedAt: 2026-12-10
 featured: true
 seoTitle: "Was the Beginning of Civilization Actually the Downfall of Humanity? | ZortoJnr"
 seoDescription: "A reflection on agriculture, institutions and whether the systems we built to organise human life also began to restrict it."
+coverImage: "/images/the-consummation-thomas-cole.jpg"
+coverImageAlt: "A classical city and harbor lined with monumental columns beneath a pale sky."
+coverImageCaption: "The Consummation, 1836. Thomas Cole."
 ---
 
 Humanity celebrates civilization as the greatest evidence of its progress. We measure our advancement through skyscrapers, universities, technological inventions, economic systems and the complexity of our institutions. But beneath this celebration lies a question we rarely dare to ask: What if the very thing we consider our greatest achievement was also the beginning of our decline? What if, in our pursuit of order, convenience and advancement, we unknowingly surrendered something fundamental about being human?

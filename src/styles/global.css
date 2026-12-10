@@ -434,6 +434,25 @@ summary:focus-visible {
 	border-left: 1px solid var(--line-dark);
 }
 
+.featured-cover {
+	margin: 0 0 30px;
+}
+
+.featured-cover img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 1.48;
+	object-fit: cover;
+}
+
+.featured-cover figcaption,
+.article-cover figcaption {
+	margin-top: 9px;
+	color: var(--muted);
+	font-size: 9px;
+	line-height: 1.5;
+}
+
 .quote-mark {
 	position: absolute;
 	top: -12px;
@@ -908,6 +927,23 @@ summary:focus-visible {
 	background: var(--line);
 }
 
+.article-cover {
+	width: min(100%, 890px);
+	margin: 34px auto 0;
+}
+
+.article-cover img {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 1.48;
+	object-fit: cover;
+}
+
+.article-cover figcaption {
+	font-size: 10px;
+}
+
 .article-body {
 	width: min(100%, 690px);
 	margin: 48px auto 0;
@@ -1153,6 +1189,10 @@ summary:focus-visible {
 		margin-top: 43px;
 	}
 
+	.article-cover {
+		margin-top: 29px;
+	}
+
 	.article-body {
 		font-size: 18px;
 	}
@@ -1364,6 +1404,10 @@ summary:focus-visible {
 
 	.article-header-rule {
 		margin-top: 31px;
+	}
+
+	.article-cover {
+		margin-top: 24px;
 	}
 
 	.article-body {

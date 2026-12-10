@@ -31,6 +31,7 @@ seoDescription: "Optional search and social description"
 # readingTime: 6
 # coverImage: "/images/an-essay-title.jpg"
 # coverImageAlt: "Description of the image"
+# coverImageCaption: "Image caption or credit"
 ---
 
 Write the essay in Markdown. Headings, paragraphs, quotations, links, images,
