@@ -1,43 +1,51 @@
-<div class="hero-artwork" role="group" aria-label="Illustrations of civilization, reading, the world and society">
-	<figure>
-		<img
-			src="/images/hero-civilization.jpg"
-			alt="A group gathered around a table beneath a glowing orange sun."
-			width="736"
-			height="736"
-			decoding="async"
-		/>
-	</figure>
-	<figure>
-		<img
-			src="/images/hero-reading.jpg"
-			alt="A seated reader absorbed in a book with a vivid red cover."
-			width="736"
-			height="736"
-			decoding="async"
-		/>
-	</figure>
-	<figure>
-		<img
-			src="/images/hero-world-in-hand.jpg"
-			alt="A hand supporting Earth, ringed by landmarks from around the world."
-			width="736"
-			height="736"
-			decoding="async"
-		/>
-	</figure>
-	<figure>
-		<img
-			src="/images/hero-society-and-systems.jpg"
-			alt="A collage of economic charts, city life and people navigating change."
-			width="736"
-			height="798"
-			decoding="async"
-		/>
-	</figure>
+<div class="hero-artwork-wrap">
+	<div class="hero-artwork" role="group" aria-label="Illustrations of civilization, reading, the world and society">
+		<figure>
+			<img
+				src="/images/hero-civilization.jpg"
+				alt="A group gathered around a table beneath a glowing orange sun."
+				width="736"
+				height="736"
+				decoding="async"
+			/>
+		</figure>
+		<figure>
+			<img
+				src="/images/hero-reading.jpg"
+				alt="A seated reader absorbed in a book with a vivid red cover."
+				width="736"
+				height="736"
+				decoding="async"
+			/>
+		</figure>
+		<figure>
+			<img
+				src="/images/hero-world-in-hand.jpg"
+				alt="A hand supporting Earth, ringed by landmarks from around the world."
+				width="736"
+				height="736"
+				decoding="async"
+			/>
+		</figure>
+		<figure>
+			<img
+				src="/images/hero-society-and-systems.jpg"
+				alt="A collage of economic charts, city life and people navigating change."
+				width="736"
+				height="798"
+				decoding="async"
+			/>
+		</figure>
+	</div>
+	<button class="motion-control" type="button" hidden>Enable tilt interaction</button>
+	<p class="motion-status" role="status" aria-live="polite"></p>
 </div>
 
 <style>
+	.hero-artwork-wrap {
+		width: 100%;
+	}
+
 	.hero-artwork {
 		display: grid;
 		width: min(920px, calc(100vw - 88px));
@@ -56,7 +64,11 @@
 		overflow: hidden;
 		border: 1px solid rgb(37 40 33 / 8%);
 		background: var(--paper-deep);
-		transform: translateY(var(--offset));
+		transform: translate3d(
+			var(--motion-x, 0px),
+			calc(var(--offset) + var(--motion-y, 0px)),
+			0
+		) rotate(var(--motion-rotation, 0deg));
 		transition: transform 200ms ease, border-color 200ms ease;
 	}
 
@@ -86,17 +98,61 @@
 
 	.hero-artwork figure:hover {
 		border-color: var(--line-dark);
-		transform: translateY(calc(var(--offset) - 4px));
+		transform: translate3d(
+			var(--motion-x, 0px),
+			calc(var(--offset) + var(--motion-y, 0px) - 4px),
+			0
+		) rotate(var(--motion-rotation, 0deg));
 	}
 
 	.hero-artwork figure:hover img {
 		transform: scale(1.025);
 	}
 
+	.motion-control {
+		display: block;
+		margin: 16px auto 0;
+		padding: 7px 12px;
+		border: 1px solid var(--line);
+		border-radius: 999px;
+		background: transparent;
+		color: var(--muted);
+		font: inherit;
+		font-size: 11px;
+		cursor: pointer;
+	}
+
+	.motion-control[hidden] {
+		display: none;
+	}
+
+	.motion-control:focus-visible {
+		outline: 2px solid var(--rust);
+		outline-offset: 3px;
+	}
+
+	.motion-status {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		padding: 0;
+		margin: -1px;
+		overflow: hidden;
+		clip: rect(0, 0, 0, 0);
+		white-space: nowrap;
+		border: 0;
+	}
+
 	@media (max-width: 760px) {
 		.hero-artwork {
 			width: min(650px, calc(100vw - 64px));
 			gap: 12px;
+		}
+	}
+
+	@media (max-width: 760px) and (hover: none) {
+		.hero-artwork figure {
+			transition: border-color 200ms ease;
 		}
 	}
 
@@ -126,3 +182,93 @@
 		}
 	}
 </style>
+
+<script>
+	const artwork = document.querySelector<HTMLElement>(".hero-artwork");
+	const motionControl = document.querySelector<HTMLButtonElement>(".motion-control");
+	const motionStatus = document.querySelector<HTMLElement>(".motion-status");
+	const figures = artwork?.querySelectorAll<HTMLElement>("figure");
+	const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+	const mobileTouch = window.matchMedia("(max-width: 760px) and (hover: none)").matches;
+
+	if (artwork && figures && !reduceMotion && mobileTouch) {
+		const orientationApi = window.DeviceOrientationEvent as
+			| (typeof DeviceOrientationEvent & {
+					requestPermission?: () => Promise<PermissionState>;
+			  })
+			| undefined;
+
+		if (orientationApi) {
+			const startListening = () => {
+				let baselineBeta: number | undefined;
+				let baselineGamma: number | undefined;
+				let currentX = 0;
+				let currentY = 0;
+				let targetX = 0;
+				let targetY = 0;
+				let frame: number | undefined;
+				const depths = [-1, 0.7, -0.7, 1];
+
+				const animate = () => {
+					currentX += (targetX - currentX) * 0.2;
+					currentY += (targetY - currentY) * 0.2;
+
+					figures.forEach((figure, index) => {
+						const depth = depths[index] ?? 1;
+						figure.style.setProperty("--motion-x", `${currentX * depth * 5}px`);
+						figure.style.setProperty("--motion-y", `${currentY * depth * 5}px`);
+						figure.style.setProperty(
+							"--motion-rotation",
+							`${currentX * depth * 0.6}deg`,
+						);
+					});
+
+					if (
+						Math.abs(targetX - currentX) > 0.01 ||
+						Math.abs(targetY - currentY) > 0.01
+					) {
+						frame = window.requestAnimationFrame(animate);
+					} else {
+						currentX = targetX;
+						currentY = targetY;
+						frame = undefined;
+					}
+				};
+
+				window.addEventListener("deviceorientation", (event) => {
+					if (event.beta === null || event.gamma === null) return;
+					baselineBeta ??= event.beta;
+					baselineGamma ??= event.gamma;
+					targetX = Math.max(-1, Math.min(1, (event.gamma - baselineGamma) / 18));
+					targetY = Math.max(-1, Math.min(1, (event.beta - baselineBeta) / 18));
+					if (frame === undefined) frame = window.requestAnimationFrame(animate);
+				});
+			};
+
+			if (typeof orientationApi.requestPermission === "function" && motionControl) {
+				motionControl.hidden = false;
+				motionControl.addEventListener("click", async () => {
+					try {
+						const permission = await orientationApi.requestPermission?.();
+						if (permission !== "granted") {
+							if (motionStatus) {
+								motionStatus.textContent = "Motion access was not enabled.";
+							}
+							return;
+						}
+						startListening();
+						motionControl.hidden = true;
+					} catch (error) {
+						console.error("Could not enable hero motion.", error);
+						if (motionStatus) {
+							motionStatus.textContent =
+								"Could not enable motion. Check your browser settings.";
+						}
+					}
+				});
+			} else {
+				startListening();
+			}
+		}
+	}
+</script>
