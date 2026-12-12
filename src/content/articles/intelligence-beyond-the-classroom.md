@@ -3,7 +3,7 @@ title: "Intelligence Beyond the Classroom"
 slug: "intelligence-beyond-the-classroom"
 excerpt: "Why being book smart does not necessarily mean being smart about life: a reflection on the many dimensions of intelligence and what education can measure."
 category: "Philosophy & Ideas"
-publishedAt: 2026-12-12
+publishedAt: 2026-12-13
 featured: true
 seoTitle: "Intelligence Beyond the Classroom | ZortoJnr"
 seoDescription: "Academic excellence is valuable, but intelligence extends beyond grades. A reflection on practical, emotional, social and creative capability."
