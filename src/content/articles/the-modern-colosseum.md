@@ -28,6 +28,12 @@ And perhaps a more uncomfortable question: **while we are so invested in watchin
 
 This is not an argument against sports. Sports can inspire, unite communities, create opportunities and give people genuine joy.
 
+In fact, I love sports myself. When it comes to football, I am a die-hard Lionel Messi fan. I understand the excitement of watching a great player, the emotions that come with supporting a team and the joy of witnessing extraordinary sporting moments.
+
+But perhaps that is precisely why I find this conversation worth having. Enjoying something does not mean we should never question our relationship with it.
+
+The question, then, is not whether sports are good or bad. It is whether we sometimes give entertainment more of our attention than we give to the things that matter in our own lives.
+
 But there is an interesting historical parallel worth examining.
 
 Long before modern stadiums, television broadcasts and billion-dollar sports contracts, another civilisation understood the extraordinary power of public entertainment.
