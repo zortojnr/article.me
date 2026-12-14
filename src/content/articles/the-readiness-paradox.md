@@ -158,7 +158,7 @@ Development is not a race in which everyone must arrive at the same destination 
 
 ## CONCLUSION: POTENTIAL IS NOT PREPARATION
 
-I keep returning to that morning at church.
+I keep returning to that evening at church.
 
 The sound technicians were working towards a standard that the audience could not necessarily recognise. What appeared complete to one person still had room for refinement in the eyes of those who understood the work.
 
