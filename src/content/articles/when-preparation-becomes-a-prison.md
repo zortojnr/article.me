@@ -1,11 +1,11 @@
 ---
-title: "When Preparation Becomes a Prison"
+title: "The Readiness Paradox: When Preparation Becomes a Prison"
 slug: "when-preparation-becomes-a-prison"
 excerpt: "What if your pursuit of perfection is keeping you from beginning? A reflection on preparation, perfectionism and learning to begin before you feel ready."
 category: "Personal Reflections"
 publishedAt: 2026-12-15
 featured: true
-seoTitle: "When Preparation Becomes a Prison | ZortoJnr"
+seoTitle: "The Readiness Paradox: When Preparation Becomes a Prison | ZortoJnr"
 seoDescription: "A reflection on preparation, perfectionism and learning to begin before readiness becomes an excuse for delay."
 coverImage: "/images/when-preparation-becomes-a-prison.jpg"
 coverImageAlt: "A weathered house suspended above exposed structural supports."
