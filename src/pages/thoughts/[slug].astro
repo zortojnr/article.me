@@ -87,7 +87,7 @@ const readingTime = getReadingTime(article);
 		<div class="article-body">
 			{article.data.locked ? (
 				<p class="article-lock-notice" role="status">
-					This article is temporarily unavailable. Please check back later.
+					{article.data.lockedMessage ?? "This article is temporarily unavailable. Please check back later."}
 				</p>
 			) : <Content />}
 		</div>
