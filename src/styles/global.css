@@ -972,6 +972,16 @@ summary:focus-visible {
 	margin: 0 0 25px;
 }
 
+.article-lock-notice {
+	padding: 22px 24px;
+	border: 1px solid var(--line);
+	color: var(--forest);
+	font-family: var(--sans);
+	font-size: 15px;
+	line-height: 1.65;
+	text-align: center;
+}
+
 .article-body h2,
 .article-body h3 {
 	margin: 61px 0 20px;

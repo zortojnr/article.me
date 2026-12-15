@@ -16,6 +16,7 @@ const articles = defineCollection({
 		coverImageAlt: z.string().optional(),
 		coverImageCaption: z.string().optional(),
 		featured: z.boolean().default(false),
+		locked: z.boolean().default(false),
 		seoTitle: z.string().optional(),
 		seoDescription: z.string().optional(),
 	}),

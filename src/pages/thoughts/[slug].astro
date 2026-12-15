@@ -85,16 +85,22 @@ const readingTime = getReadingTime(article);
 		)}
 
 		<div class="article-body">
-			<Content />
+			{article.data.locked ? (
+				<p class="article-lock-notice" role="status">
+					This article is temporarily unavailable. Please check back later.
+				</p>
+			) : <Content />}
 		</div>
 
-		<div class="article-share">
-			<span class="share-label">Pass the thought along</span>
-			<button class="share-button" type="button" data-share>
-				Share this essay <span aria-hidden="true">↗</span>
-			</button>
-			<span class="share-status" data-share-status role="status" aria-live="polite"></span>
-		</div>
+		{!article.data.locked && (
+			<div class="article-share">
+				<span class="share-label">Pass the thought along</span>
+				<button class="share-button" type="button" data-share>
+					Share this essay <span aria-hidden="true">↗</span>
+				</button>
+				<span class="share-status" data-share-status role="status" aria-live="polite"></span>
+			</div>
+		)}
 
 		<nav class="article-pagination" aria-label="Article navigation">
 			{previous ? (
