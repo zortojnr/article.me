@@ -174,3 +174,33 @@ Perhaps the greatest question is not simply whether we understand the darkness t
 It is whether we are intentional about the kind of human beings we are becoming.
 
 **Because character is not merely what we claim to be. It is what our repeated choices reveal about us.**
+
+## FOR THE CURIOUS
+
+If you are curious about some of the individuals I studied, this is a list of serial killers you can look into. You can check out any of them on this list.
+
+1. Ted Bundy
+2. Jeffrey Dahmer
+3. John Wayne Gacy
+4. Richard Ramirez
+5. Edmund Kemper
+6. Dennis Rader
+7. David Berkowitz
+8. Aileen Wuornos
+9. Gary Ridgway
+10. Samuel Little
+11. Joseph James DeAngelo
+12. Charles Manson
+13. Andrei Chikatilo
+14. Pedro Lopez
+15. Luis Garavito
+16. Robert Hansen
+17. Zodiac Killer
+18. BTK Killer
+19. H.H. Holmes
+20. Jack the Ripper
+21. Ed Gein
+22. Albert Fish
+23. Israel Keyes
+24. Richard Cottingham
+25. Anatoly Onoprienko
