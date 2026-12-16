@@ -5,8 +5,7 @@ excerpt: "What can the darkest cases reveal about human character? A reflection 
 category: "Personal Reflections"
 publishedAt: 2026-12-15
 featured: true
-locked: true
-lockedMessage: "This article is temporarily unavailable. It will be ready in a few hours. Please check back soon."
+locked: false
 seoTitle: "What Serial Killers Taught Me About Human Nature | ZortoJnr"
 seoDescription: "A reflection on character, morality and the human heart, drawn from studying some of the darkest cases in criminal history."
 coverImage: "/images/what-serial-killers-taught-me-about-human-nature.jpg"
