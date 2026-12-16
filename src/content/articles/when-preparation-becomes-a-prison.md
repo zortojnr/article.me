@@ -5,7 +5,7 @@ excerpt: "What if your pursuit of perfection is keeping you from beginning? A re
 category: "Personal Reflections"
 publishedAt: 2026-12-15
 featured: true
-locked: true
+locked: false
 seoTitle: "The Readiness Paradox: When Preparation Becomes a Prison | ZortoJnr"
 seoDescription: "A reflection on preparation, perfectionism and learning to begin before readiness becomes an excuse for delay."
 coverImage: "/images/when-preparation-becomes-a-prison.jpg"
