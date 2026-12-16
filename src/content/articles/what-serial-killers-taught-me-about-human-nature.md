@@ -17,7 +17,7 @@ coverImageCaption: "Ted Bundy, featured in the documentary Mind of a Monster."
 
 ## What the Darkest Cases of Human Behaviour Reveal About the Heart, Character and the People We Become.
 
-During the month of July, I spent a considerable amount of time studying serial killers. I watched and examined approximately three documentaries every week, exploring the backgrounds, personalities, childhood experiences and crimes of different individuals.
+During July and August, I spent a considerable amount of time studying serial killers. I watched and examined approximately three documentaries every day, exploring the backgrounds, personalities, childhood experiences and crimes of different individuals. It sums up to approximately 186 documentaries between July and August.
 
 Initially, I was interested in understanding the people behind some of the most disturbing crimes in human history. But as I watched more documentaries, I found myself thinking about something beyond the crimes themselves.
 
