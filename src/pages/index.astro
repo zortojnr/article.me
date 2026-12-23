@@ -15,8 +15,7 @@ import {
 } from "../utils/articles";
 
 const articles = sortArticles(await getCollection("articles"));
-const featuredArticle =
-	articles.find((article) => article.data.featured) ?? articles[0];
+const featuredArticle = articles[0];
 const categoryCounts = Object.fromEntries(
 	categories.map(({ name }) => [
 		name,
