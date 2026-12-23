@@ -7,9 +7,9 @@ publishedAt: 2026-12-23
 featuredQuote: "Follow people who help you grow, but never give anyone the authority to replace your conscience, your judgment or your commitment to truth."
 seoTitle: "The Danger of Following Without Discernment | ZortoJnr"
 seoDescription: "A reflection on mentorship, blind loyalty and the importance of independent thinking and discernment."
-coverImage: "/images/a-chi-dobbiamo-credere.jpg"
-coverImageAlt: "Cover artwork titled A chi dobbiamo credere?"
-coverImageCaption: "A chi dobbiamo credere?"
+coverImage: "/images/los-nuevos-leviatanes-andreu-jaume.jpg"
+coverImageAlt: "Cover artwork for Los nuevos leviatanes by Andreu Jaume."
+coverImageCaption: "Los nuevos leviatanes, por Andreu Jaume."
 ---
 
 ### When Admiration Becomes Blind Loyalty and Mentorship Replaces Independent Thinking.
