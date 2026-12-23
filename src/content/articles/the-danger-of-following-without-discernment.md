@@ -4,6 +4,7 @@ slug: "the-danger-of-following-without-discernment"
 excerpt: "When admiration becomes blind loyalty and mentorship replaces independent thinking."
 category: "Society & Culture"
 publishedAt: 2026-12-23
+featuredQuote: "Follow people who help you grow, but never give anyone the authority to replace your conscience, your judgment or your commitment to truth."
 seoTitle: "The Danger of Following Without Discernment | ZortoJnr"
 seoDescription: "A reflection on mentorship, blind loyalty and the importance of independent thinking and discernment."
 coverImage: "/images/a-chi-dobbiamo-credere.jpg"

@@ -12,6 +12,7 @@ const articles = defineCollection({
 		category: z.enum(categoryNames),
 		publishedAt: z.coerce.date(),
 		readingTime: z.number().int().positive().optional(),
+		featuredQuote: z.string().min(1).optional(),
 		coverImage: z.string().optional(),
 		coverImageAlt: z.string().optional(),
 		coverImageCaption: z.string().optional(),

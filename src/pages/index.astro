@@ -82,8 +82,8 @@ const categoryCounts = Object.fromEntries(
 							)}
 							<span class="quote-mark" aria-hidden="true">“</span>
 							<blockquote>
-								Because character is not merely what we claim to be. It is what
-								our repeated choices reveal about us.
+								{featuredArticle.data.featuredQuote ??
+									featuredArticle.data.excerpt}
 							</blockquote>
 							<div class="featured-note-rule"></div>
 							<span class="featured-note-caption">
