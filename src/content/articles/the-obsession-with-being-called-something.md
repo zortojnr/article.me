@@ -7,9 +7,9 @@ publishedAt: 2026-12-25
 featuredQuote: "A title should communicate something about a person's responsibility or accomplishment. It should never become a substitute for the substance it is supposed to represent."
 seoTitle: "The Social Construction of Importance | ZortoJnr"
 seoDescription: "A reflection on professional and religious titles, recognition, status and the substance behind human achievement."
-coverImage: "/images/the-top-stories-in-sustainability-and-design.jpg"
-coverImageAlt: "Illustrated cover for The Top Stories in Sustainability and Design."
-coverImageCaption: "The Top Stories in Sustainability and Design."
+coverImage: "/images/the-social-construction-of-importance.jpe"
+coverImageAlt: "Cover image for The Social Construction of Importance."
+coverImageCaption: "The Social Construction of Importance."
 ---
 
 # The Social Construction of Importance
