@@ -1,6 +1,7 @@
 ---
 import type { Article } from "../utils/articles";
 import { categorySlug, formatDate, getArticleUrl, getReadingTime } from "../utils/articles";
+import ArticleReads from "./ArticleReads.astro";
 
 interface Props {
 	article: Article;
@@ -29,6 +30,7 @@ const { title, excerpt, category, publishedAt, coverImage, coverImageAlt } = art
 			<div class="article-card-meta">
 				<span>{category}</span>
 				<span>{formatDate(publishedAt)}</span>
+				<ArticleReads slug={article.data.slug} />
 			</div>
 			<h3>{title}</h3>
 			<p>{excerpt}</p>

@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from "astro:content";
 import ArticleCard from "../../components/ArticleCard.astro";
+import ArticleReads from "../../components/ArticleReads.astro";
 import SiteFooter from "../../components/SiteFooter.astro";
 import SiteHeader from "../../components/SiteHeader.astro";
 import SiteLayout from "../../components/SiteLayout.astro";
@@ -60,8 +61,13 @@ const readingTime = getReadingTime(article);
 				<a href="/#thoughts">{category}</a>
 				<span aria-hidden="true">·</span>
 				<time datetime={publishedAt.toISOString()}>{formatDate(publishedAt)}</time>
-				<span aria-hidden="true">·</span>
-				<span>{readingTime} min read</span>
+				{!article.data.locked && (
+					<>
+						<span aria-hidden="true">·</span>
+						<span>{readingTime} min read</span>
+						<ArticleReads slug={article.data.slug} />
+					</>
+				)}
 			</div>
 			<h1>{title}</h1>
 			<p class="article-deck">{excerpt}</p>

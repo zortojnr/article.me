@@ -405,6 +405,35 @@ summary:focus-visible {
 	color: var(--rust);
 }
 
+.article-reads {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	color: var(--ink-soft);
+	font-size: 10px;
+	font-variant-numeric: tabular-nums;
+	letter-spacing: 0;
+	line-height: 1;
+	text-transform: none;
+	white-space: nowrap;
+}
+
+.article-reads svg {
+	display: block;
+	width: 16px;
+	height: 16px;
+	flex: none;
+	fill: none;
+	stroke: currentColor;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+	stroke-width: 1.6;
+}
+
+.article-card-meta .article-reads {
+	font-size: 9px;
+}
+
 .featured-main h2 {
 	max-width: 660px;
 	margin: 19px 0 17px;

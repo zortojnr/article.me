@@ -1,6 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import ArticleCard from "../components/ArticleCard.astro";
+import ArticleReads from "../components/ArticleReads.astro";
 import CuriosityArtwork from "../components/CuriosityArtwork.astro";
 import SiteFooter from "../components/SiteFooter.astro";
 import SiteHeader from "../components/SiteHeader.astro";
@@ -60,6 +61,7 @@ const categoryCounts = Object.fromEntries(
 								<time datetime={featuredArticle.data.publishedAt.toISOString()}>
 									{formatDate(featuredArticle.data.publishedAt)}
 								</time>
+								<ArticleReads slug={featuredArticle.data.slug} />
 							</div>
 							<h2 id="featured-title">{featuredArticle.data.title}</h2>
 							<p class="featured-excerpt">{featuredArticle.data.excerpt}</p>

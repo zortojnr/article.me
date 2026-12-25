@@ -44,3 +44,19 @@ the content collection. Reading time is estimated at 220 words per minute and
 can be overridden in frontmatter. Mark one article `featured: true` to choose
 the homepage feature; if none is marked, the most recently published article is
 featured automatically.
+
+## Reader counts
+
+Reader counts use Supabase. Create a project and run the SQL in
+`supabase/migrations/20261210194500_article_read_counts.sql` in your Supabase
+SQL editor, then set `PUBLIC_SUPABASE_URL` and `PUBLIC_SUPABASE_ANON_KEY` in
+`.env` for local builds and in your hosting provider's build environment.
+`.env.example` lists the required variable names. Use only the public anon key;
+never expose a Supabase service-role key.
+
+Each article open counts at most once per browser per UTC day. The browser
+stores only a per-article date marker; Supabase stores aggregate counts, not
+reader identities. These are approximate article visits, not verified people
+or completed reads; clearing browser storage can allow another count. New
+articles use their content slug automatically. If the counter is unconfigured
+or unavailable, the UI shows no fabricated count and logs the error.
