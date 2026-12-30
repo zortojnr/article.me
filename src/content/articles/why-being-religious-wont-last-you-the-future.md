@@ -24,6 +24,8 @@ I do not believe it will.
 
 Faith is essential, but faith should not become an excuse for intellectual passivity. Our relationship with God should produce people who are wiser, more discerning, more capable and better equipped to engage with the world.
 
+**Most of the people who ever influence the world are never in public.**
+
 To understand why this matters, consider a passage in Ezekiel.
 
 ## The men who map out the sins of a generation
