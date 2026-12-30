@@ -26,7 +26,7 @@ Faith is essential, but faith should not become an excuse for intellectual passi
 
 To understand why this matters, consider a passage in Ezekiel.
 
-## 1. The men who map out the sins of a generation
+## The men who map out the sins of a generation
 
 In Ezekiel 11:1-4 (MSG), the prophet is shown a group of influential men in Jerusalem. These were not ordinary individuals. They occupied positions of authority and had influence over the direction of the city. Yet, their counsel was wicked, and their leadership contributed to the moral condition of the people.
 
@@ -50,11 +50,11 @@ The question, therefore, is not simply what people are watching. It is who gets 
 
 Who determines what is desirable? Who decides what receives attention? Who benefits from the behaviours being encouraged? What kind of people are these systems producing?
 
-Ezekiel's message reminds us that leadership and influence are never morally neutral. People in positions of power can shape the direction of entire communities.
+**Ezekiel's message reminds us that leadership and influence are never morally neutral.** People in positions of power can shape the direction of entire communities.
 
 This is why discernment matters. We cannot afford to consume everything without examining the ideas behind it.
 
-## 2. The church cannot afford to be perpetually behind the times
+## The church cannot afford to be perpetually behind the times
 
 One of the things that concerns me is how easily some religious communities become disconnected from developments outside their immediate environments.
 
@@ -64,7 +64,7 @@ These are not distant conversations. They are already influencing people's livel
 
 Yet, in some religious environments, conversations about these developments remain limited. We may spend hours discussing the challenges young people face without sufficiently understanding the systems producing those challenges. We may pray for people to find opportunities without equipping them with the knowledge and skills required to recognise and create those opportunities.
 
-The problem is not that the church prays too much. The problem is when prayer becomes a substitute for preparation.
+**The problem is not that the church prays too much. The problem is when prayer becomes a substitute for preparation.**
 
 Consider Exodus 31:1-5 (MSG).
 
@@ -84,9 +84,9 @@ The church should be a place where people are spiritually grounded and intellect
 
 We need people who understand scripture, but also understand economics. People who can pray, but can also build institutions. People who have convictions, but can also develop technologies, solve problems, create businesses and contribute meaningfully to society.
 
-The world does not only need people who can identify its problems. It needs people capable of developing solutions.
+**The world does not only need people who can identify its problems. It needs people capable of developing solutions.**
 
-## 3. What *The Social Dilemma* teaches us about the world we are living in
+## What *The Social Dilemma* teaches us about the world we are living in
 
 In 2020, the documentary *The Social Dilemma* brought attention to an important question: how much control do we really have over the things competing for our attention?
 
@@ -98,7 +98,7 @@ Notifications bring us back to applications. Infinite scrolling makes it difficu
 
 These systems are not simply displaying information. Their design can influence our attention, habits, interests and perceptions.
 
-The important lesson is that whoever understands human behaviour and has the ability to design systems around it can exercise considerable influence over people's decisions.
+**The important lesson is that whoever understands human behaviour and has the ability to design systems around it can exercise considerable influence over people's decisions.**
 
 Now consider the implications.
 
@@ -114,7 +114,7 @@ This is why we cannot afford to remain ignorant of the world we inhabit.
 
 If we do not understand the systems influencing us, we may spend our lives responding to forces we never took the time to examine.
 
-## 4. You serve a multifaceted God
+## You serve a multifaceted God
 
 Perhaps one of the biggest limitations in our understanding of God is that we sometimes become familiar with only a few dimensions of His nature.
 
@@ -128,7 +128,7 @@ In Genesis 1:26-28 (MSG), humanity is created in God's image and given responsib
 
 Dominion is not merely about having authority. It involves responsibility, stewardship and the ability to manage what has been entrusted to us.
 
-And you cannot responsibly manage what you refuse to understand.
+**And you cannot responsibly manage what you refuse to understand.**
 
 Look at the lives of certain people in scripture.
 
@@ -152,13 +152,13 @@ We must study, observe, investigate, question, experiment and apply what we lear
 
 God can give wisdom, but we must be willing to develop the capacity to use it.
 
-## 5. Understanding the times is a responsibility
+## Understanding the times is a responsibility
 
 The sons of Issachar possessed two important abilities: they understood the times, and they knew what Israel should do.
 
 These are two different things.
 
-Understanding what is happening is not the same as knowing how to respond to it.
+**Understanding what is happening is not the same as knowing how to respond to it.**
 
 You can recognise that artificial intelligence is changing the world without understanding what opportunities or risks it creates. You can recognise that an economy is struggling without understanding the economic forces responsible for the situation. You can complain about the challenges facing young people without understanding the psychological, technological and social systems influencing their behaviour.
 
@@ -176,7 +176,7 @@ A person who understands the times is better positioned to recognise emerging pr
 
 The future will not wait for us to become comfortable with the present.
 
-## 6. You cannot rule what you refuse to understand
+## You cannot rule what you refuse to understand
 
 There is a contradiction in wanting influence without developing competence.
 
@@ -196,13 +196,13 @@ There is a principle here that extends beyond the home.
 
 Building requires more than desire. It requires understanding. It requires the ability to recognise what is needed, organise resources, make decisions and execute ideas.
 
-Faith should not produce passivity. It should produce responsibility.
+**Faith should not produce passivity. It should produce responsibility.**
 
 If we believe we have been entrusted with a world to steward, then we must be willing to understand that world.
 
 We cannot continually ask for influence while neglecting the development of the knowledge, character and competence that responsible influence demands.
 
-## 7. Become more than a religious consumer
+## Become more than a religious consumer
 
 There is a difference between participating in a religious environment and taking personal responsibility for your development.
 
@@ -216,9 +216,9 @@ You must become a student yourself.
 
 Read beyond what is recommended from the pulpit. Develop the habit of asking questions. Examine ideas. Study the world around you. Learn how institutions work. Understand the industries shaping your society. Explore the technologies influencing your generation.
 
-Do not confuse ignorance with holiness.
+**Do not confuse ignorance with holiness.**
 
-You do not honour the Creator by refusing to understand His creation.
+**You do not honour the Creator by refusing to understand His creation.**
 
 And you do not become spiritually mature by remaining intellectually dependent.
 
