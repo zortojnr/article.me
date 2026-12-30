@@ -2,7 +2,7 @@
 title: "Why Being Religious Won't Last You the Future"
 slug: "why-being-religious-wont-last-you-the-future"
 excerpt: "The danger of spiritual complacency in a world that demands understanding and discernment."
-category: "Faith & Future"
+category: "Philosophy & Ideas"
 publishedAt: 2026-12-30
 featured: true
 seoTitle: "Why Being Religious Won't Last You the Future | ZortoJnr"
@@ -250,6 +250,3 @@ Because the future will be shaped by people who understand the times, recognise 
 
 **Do not mistake being religious for being ready. The future will demand understanding, and your faith should make you more prepared to meet that demand, not less.**
 
----
-
-Estimated reading time: 7 minutes · Scripture references use the MSG translation as the intended reference. Biblical passages are paraphrased rather than presented as extended verbatim quotations.
